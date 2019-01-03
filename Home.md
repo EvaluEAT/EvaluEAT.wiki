@@ -1,1 +1,8 @@
 Welcome to the EvaluEAT wiki!
+
+***
+# Content
+## Getting started
+* [Deployment of the application](https://github.com/EvaluEAT/EvaluEAT/wiki/Deployment-of-the-application)
+## Development guide
+* [API modification](https://github.com/EvaluEAT/EvaluEAT/wiki/API-modification)
