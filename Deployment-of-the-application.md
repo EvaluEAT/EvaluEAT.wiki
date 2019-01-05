@@ -7,12 +7,22 @@
 
 ## Steps
 
-1. Clone this repository
-2. Open repository in Git bash
+1. Clone EvaluEAT repositories
+2. Open EvaluEATenvironment repository in Git bash
 3. Start docker and log in with Docker ID.
-3. Execute command: `./gradlew bootWar -Pdev jibDockerBuild`
-4. Execute command: `docker-compose -f src/main/docker/app.yml up -d`
-5. Application will be available at http://localhost:8081 (see also http://localhost:8081/v1/app)
+3. Fast way
+
+    * Execute command: `./redeploy_all.sh`
+    * Answer the qestions (if not sure, just answer "y" for all of them)
+
+4. "Advanced" way
+
+    * Execute command: `./gradlew bootWar -Pdev jibDockerBuild`
+    * Execute command: `docker-compose -f src/main/docker/app.yml up -d`
+
+5. Core service will be available at http://localhost:8081 (see also http://localhost:8081/v1/app)
+6. Gateway application will be available at http://localhost:8080, you can login with admin/admin
+7. Registry will be available at http://localhost:8761, you can login with admin/admin
 
 ## Overview of used technologies
 
