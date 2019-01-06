@@ -1,2 +1,2 @@
-1. Cloud hosting?
+1. Entity search API
 1. Implement first use cases...
