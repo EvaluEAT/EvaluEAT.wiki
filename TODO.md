@@ -1,2 +1,2 @@
-1. Entity search API
+1. Entity search API tests
 1. Implement first use cases...
